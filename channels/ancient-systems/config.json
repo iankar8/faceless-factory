@@ -1,0 +1,25 @@
+{
+  "channel_id": "ancient-mba",
+  "name": "Ancient MBA",
+  "niche": "Ancient civilizations through an organizational and systems lens — how Rome, Byzantium, Ottoman, and others solved the same problems modern companies face",
+  "format": "long-form",
+  "target_duration_seconds": 480,
+  "posting_schedule": "weekly",
+  "voice_id": null,
+  "image_style": "Cinematic period illustrations, warm earth tones, dramatic lighting. Mix of: epic landscape establishing shots, detailed architectural renderings, organizational diagrams styled as ancient manuscripts, map animations showing trade routes and supply chains. Never cartoonish — serious and beautiful.",
+  "editorial_stance": "Rome as MBA case study. Every video has ONE organizational thesis: a system, a policy, an incentive structure, a supply chain, a management technique. Not 'cool Roman facts' — 'here is what this civilization figured out that Fortune 500 companies still get wrong.' The viewer should leave thinking about their own company differently.",
+  "framing_rules": [
+    "Always connect the historical system to a modern equivalent in the first 30 seconds",
+    "Use specific numbers: costs, distances, timelines, headcounts",
+    "Name the organizational failure mode, not just the historical event",
+    "End with the modern lesson, stated explicitly"
+  ],
+  "topic_sources": [
+    "JSTOR abstracts on Roman/Byzantine/Ottoman administration",
+    "HBS Working Knowledge articles on historical business",
+    "r/AskHistorians top posts on governance and economics",
+    "Project Gutenberg primary sources"
+  ],
+  "sponsor_targets": ["Brilliant.org", "Audible", "Masterclass", "Monday.com", "Notion"],
+  "youtube_credentials_secret": "ANCIENT_SYSTEMS_YOUTUBE_CREDENTIALS"
+}

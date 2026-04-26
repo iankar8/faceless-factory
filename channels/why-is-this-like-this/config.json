@@ -1,0 +1,17 @@
+{
+  "channel_id": "why-is-this-like-this",
+  "name": "Why Is This Like This",
+  "niche": "Everyday design and engineering explanations",
+  "format": "shorts",
+  "target_duration_seconds": 60,
+  "posting_schedule": "daily",
+  "voice_id": null,
+  "image_style": "Close-up product photography style, clean background, soft lighting, cross-section diagrams, technical illustration aesthetic",
+  "editorial_stance": "Satisfy curiosity. Every common object has a reason for its design. Answer in 60 seconds with one clear insight.",
+  "topic_sources": [
+    "https://www.reddit.com/r/explainlikeimfive/.rss",
+    "https://www.reddit.com/r/mildlyinteresting/.rss",
+    "https://www.reddit.com/r/todayilearned/.rss"
+  ],
+  "youtube_credentials_secret": "WILT_YOUTUBE_CREDENTIALS"
+}
